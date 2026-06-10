@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Vector database (generated — regenerate by running vector.py)
+chromaDB/
+
+# # PDF files (may contain personal information)
+# *.pdf
